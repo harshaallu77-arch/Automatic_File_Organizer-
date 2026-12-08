@@ -870,3 +870,4 @@ tk.Label(
 
 print("FileFlow starting...")
 root.mainloop()
+print("task finished.")
